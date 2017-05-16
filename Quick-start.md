@@ -74,8 +74,7 @@ Files will be organised as follows:
 <base_directory_name>
 |-- blockChain
 |   |-- defaultNodesList.json
-|   |-- minerNodesAddresses.json
-|   `-- thickNodesAddresses.json
+|   `-- minerNodesAddresses.json
 |-- blockChainSettings.json
 |-- dbSettings.json
 |-- dht
