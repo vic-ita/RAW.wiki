@@ -57,7 +57,7 @@ usage: java -jar RAW.jar [options]
                                           home may be specified, otherwise
                                           a default one will be used.
 ```
-### Software setup
+### Software setup and execution
 
 Although the software parameters may be tuned using the CLI flags, an easier way to setup **RAW DHT** system can be attained editing its setting files. Such configuration files can be deployed on the system by means of
 
@@ -103,3 +103,11 @@ On top of the configuration files you **must** setup the default node lists, oth
 * References to DHT nodes will be saved in `dht/nodes.json`. Nonetheless, these references are highly dynamic, thus you should setup `dht/nodesInfoServer.json`. In this file references to the "stable" nodes hosting a Nodes Info server. This will allow bootstrapping nodes to get at least one valid DHT node reference.
 
 Also, as a final note, remember to setup all port settings. It is **very important** to use available and bindable port numbers, otherwise **RAW** execution will likely terminate with fatal exceptions.
+
+Once all above parameters have been setup you can run **RAW DHT** software issuing
+
+`java -jar RAW.jar -D <base_directory_name>`
+
+or simply
+
+`java -jar RAW.jar` if your base directory is the default one (created issuing `java -jar RAW.jar -z` with no further parameters).
