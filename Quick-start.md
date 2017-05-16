@@ -91,3 +91,10 @@ The json files' fields are in general self-explanatory via their names. A little
 
 * In `generalSettings.json` setting true or false in the `"DHT is OFF"` field turn on or off the DHT on the node. This means that the node will only provide a back-end block chain functionalities for the whole network.
 * In `blockChainSettings.json` the field `"Block Chain Name"` sets, clearly, a name for the block chain. It is strongly recommended that you change this name: thus your system will run its own "private" block chain.
+* In `blockChainSettings.json` via `"Mininer is ON"` you can turn on/off the block chain miner node. If the machine running **RAW** has low computational power available you might consider turning off the miner, nonetheless having a miner running on the local machine can help the resident DHT node retain its "active" status.
+* In `blockChainSettings.json` field `"Thick Client is ON"` turns on the thick client on the node or set it into a thin node configuration. If the machine running **RAW** has _very_ low computational power available a thin node configuration is advisable. On the other hand, a thick node speeds up all DHT operations easing block chain checks during software execution.
+* In `dhtSettings.json` using `"Nodes Info Server is running"` you can turn on/off a nodes info server. Such server provides bootstrapping DHT nodes with references to other active DHT nodes, allowing them to join the network.
+* In `dhtSettings.json` using `"Web GUI is on (WARNING: possible security breach)"` turns on a web interface available through `localhost:<Web GUI network port>`. Please use this carefully: the web interface has no security at all implemented in it. Use it at your risk or only if the port you are using is not reachable by other nodes over the network.
+* Use `Logging Level` in `logSettings.json` to set verbosity either on the console output and in the logging files.
+
+On top of the configuration files you **must** setup the default node lists, otherwise your nodes will obviously never connect to each other.
