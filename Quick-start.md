@@ -98,3 +98,8 @@ The json files' fields are in general self-explanatory via their names. A little
 * Use `Logging Level` in `logSettings.json` to set verbosity either on the console output and in the logging files.
 
 On top of the configuration files you **must** setup the default node lists, otherwise your nodes will obviously never connect to each other.
+
+* `blockChain/defaultNodesList.json` this file specifies a default list of block chain _thick_ nodes. The software will store known nodes in `blockChain/thickNodesAddresses.json` and revert to `defaultNodesList.json` only when needes. So, during the first bootstrap of a newly created node you should provide it with a valid `defaultNodesList.json`.
+* References to DHT nodes will be saved in `dht/nodes.json`. Nonetheless, these references are highly dynamic, thus you should setup `dht/nodesInfoServer.json`. In this file references to the "stable" nodes hosting a Nodes Info server. This will allow bootstrapping nodes to get at least one valid DHT node reference.
+
+Also, as a final note, remember to setup all port settings. It is **very important** to use available and bindable port numbers, otherwise **RAW** execution will likely terminate with fatal exceptions.
