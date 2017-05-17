@@ -11,3 +11,5 @@ It is a software implementation of a novel DHT architecture described in my Ph.D
 **RAW DHT** comes as an [Eclipse](https://www.eclipse.org/) project, contained in the "RAW" directory.
 
 You can find instructions on the basic **RAW DHT** usage on the [[Quick start]] wiki page.
+
+Read [[Security]] wiki page if you are interested on the mechanism protecting **RAW DHT** keys from tampering.
