@@ -1,4 +1,4 @@
-## Rationale
+# Rationale
 
 **RAW DHT** comes as a working, secure DHT network software. You can either use the software as a library for your projects or use it on its own. This section provides a quick guide on **RAW DHT** standalone usage.
 
