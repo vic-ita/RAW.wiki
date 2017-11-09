@@ -6,7 +6,7 @@ Welcome to the RAW wiki!
 
 **RAW DHT** is a proof-of-concept Distributed Hash Table that protects stored <key,value> pairs from Node Insertion attacks. 
 
-It is a software implementation of a novel DHT architecture described in my Ph.D. thesis "Randomness, Age, Work: Ingredients for Secure Distributed Hash Tables". My thesis will be available online on [University of Padua's archive](http://paduaresearch.cab.unipd.it/); I will update the link as soon as the system makes the document available.
+It is a software implementation of a novel DHT architecture described in my Ph.D. thesis "Randomness, Age, Work: Ingredients for Secure Distributed Hash Tables". My thesis is online at the [University of Padua's archive](http://paduaresearch.cab.unipd.it/10106/) where it is available for download as a PDF file.
 
 **RAW DHT** comes as an [Eclipse](https://www.eclipse.org/) project, contained in the "RAW" directory.
 
