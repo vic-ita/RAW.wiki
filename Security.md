@@ -1,4 +1,4 @@
-Here is briefly explained the security mechanism used by **RAW DHT**. Reading this page can give you a flavor of how RAW DHT works but, of course, this is no more than a sketch. If you are interested in the details securing the system please refer to my Ph.D. thesis "Randomness, Age, Work: Ingredients for Secure Distributed Hash Tables". My thesis will be available online on [University of Padua's archive](http://paduaresearch.cab.unipd.it/); I will update the link as soon as the system makes the document available.
+Here is briefly explained the security mechanism used by **RAW DHT**. Reading this page can give you a flavor of how RAW DHT works but, of course, this is no more than a sketch. If you are interested in the details securing the system please refer to my Ph.D. thesis "Randomness, Age, Work: Ingredients for Secure Distributed Hash Tables". My thesis is online at the [University of Padua's archive](http://paduaresearch.cab.unipd.it/10106/) where it is available for download as a PDF file.
 
 ## Introduction
 
